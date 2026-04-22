@@ -7,6 +7,7 @@ To ensure realistic performance measurement, the implementation uses aligned buf
 
 The project also includes partition management and a command interface for executing workload tests, making it suitable for analyzing SSD behavior, understanding I/O patterns, and studying the impact of sequential vs random access on storage throughput.
 
+See https://github.com/cu-ecen-aeld/final-project-zanemcmorris/wiki/Project-Overview for more information on the project
 ## Video Outline
 See <[TODO: insert link to video](https://drive.google.com/file/d/1Gzpwy3n9MbgUDTiFVzx1qjjz5c8WknAJ/view?usp=sharing)>
 
